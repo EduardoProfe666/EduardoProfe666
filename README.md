@@ -160,8 +160,8 @@
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#92](https://github.com/ernesg93/CYNDY-app/pull/92) in [ernesg93/CYNDY-app](https://github.com/ernesg93/CYNDY-app)
-2. 💪 Opened PR [#92](https://github.com/ernesg93/CYNDY-app/pull/92) in [ernesg93/CYNDY-app](https://github.com/ernesg93/CYNDY-app)
+1. ❌ Closed PR [#1](https://github.com/ernesg93/gather-knowledge/pull/1) in [ernesg93/gather-knowledge](https://github.com/ernesg93/gather-knowledge)
+2. 💪 Opened PR [#1](https://github.com/ernesg93/gather-knowledge/pull/1) in [ernesg93/gather-knowledge](https://github.com/ernesg93/gather-knowledge)
 <!--END_SECTION:activity-->
 
 ## 💡 Featured Projects
