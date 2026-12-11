@@ -218,8 +218,8 @@
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#4](https://github.com/AIKoders/ipac-ecommerce-frontend/pull/4) in [AIKoders/ipac-ecommerce-frontend](https://github.com/AIKoders/ipac-ecommerce-frontend)
-2. 💪 Opened PR [#4](https://github.com/AIKoders/ipac-ecommerce-frontend/pull/4) in [AIKoders/ipac-ecommerce-frontend](https://github.com/AIKoders/ipac-ecommerce-frontend)
+1. 💪 Opened PR [#17](https://github.com/AIKoders/ipac-ecommerce-frontend/pull/17) in [AIKoders/ipac-ecommerce-frontend](https://github.com/AIKoders/ipac-ecommerce-frontend)
+2. 🎉 Merged PR [#4](https://github.com/AIKoders/ipac-ecommerce-frontend/pull/4) in [AIKoders/ipac-ecommerce-frontend](https://github.com/AIKoders/ipac-ecommerce-frontend)
 <!--END_SECTION:activity-->
 
 ---
